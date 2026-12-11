@@ -4,151 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Монтаж видеонаблюдения в Зеленограде — ИП Такшаитов И. К.</title>
-<meta name="description" content="Монтаж видеонаблюдения под ключ в Зеленограде, Москве и области: IP и аналоговые камеры, видеорегистраторы, удалённый просмотр с телефона, обслуживание систем.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f5a524'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23111'/%3E%3C/svg%3E">
+<meta name="description" content="Монтаж систем видеонаблюдения под ключ в Зеленограде, Москве и Московской области: подбор камер, прокладка кабеля, установка и настройка регистратора, удалённый просмотр с телефона.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236C7CA2'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%235D1313'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="screens.webp">
 <style>
 :root{
-  --bg:#f4f1ea;--paper:#fffdf8;--ink:#15140f;--muted:#6b6658;--line:#e3ddcf;
-  --acc:#f5a524;--acc2:#e2571e;--dark:#15140f;--rec:#e5383b;
-  --r:18px;--max:1140px;
+  --bg:#ffffff;--g1:#E9E9E9;--g2:#CECECE;--blue:#6C7CA2;--blue-d:#56658a;--acc:#5D1313;
+  --ink:#1c1e24;--muted:#5b606c;
+  --r:16px;--max:1160px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(244,241,234,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--g1)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.01em}
-.logo i{width:34px;height:34px;border-radius:10px;background:var(--dark);display:grid;place-items:center}
-.logo i b{width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:inset 0 0 0 5px var(--acc),inset 0 0 0 8px var(--dark)}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--blue);display:grid;place-items:center}
+.logo i b{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 8px var(--acc)}
 .logo small{display:block;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:0}
-nav{display:flex;gap:26px}
+nav{display:flex;gap:28px}
 nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
-nav a:hover{color:var(--ink)}
-.call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;background:var(--dark);color:#fff;padding:10px 16px;border-radius:999px;white-space:nowrap}
-.call:hover{background:#000}
+nav a:hover{color:var(--blue)}
+.call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;border:1.5px solid var(--g2);color:var(--ink);padding:9px 16px;border-radius:10px;white-space:nowrap}
+.call svg{color:var(--blue)}
+.call:hover{border-color:var(--blue)}
 
 /* hero */
-.hero{padding:64px 0 72px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--acc2)}
-.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rec);animation:blink 1.4s infinite}
-@keyframes blink{50%{opacity:.2}}
-h1{font-size:clamp(36px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;margin:16px 0 20px;font-weight:850}
-h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--acc) 62%,var(--acc) 92%,transparent 92%)}
-.lead{font-size:19px;color:var(--muted);max-width:540px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:14px;font-weight:750;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.btn.primary{background:var(--acc);color:var(--ink);box-shadow:0 8px 0 -2px #c9831a}
-.btn.primary:hover{transform:translateY(-1px)}
-.btn.ghost{background:transparent;border:2px solid var(--ink)}
-.facts{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
-.facts div{border-left:3px solid var(--acc);padding-left:12px}
-.facts b{display:block;font-size:24px;letter-spacing:-.02em}
+.hero{position:relative;overflow:hidden;min-height:640px;display:flex;align-items:center}
+.hero-img{position:absolute;top:0;right:0;bottom:0;width:58%;background:url(screens.webp) 62% center/cover no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 22%,#000 48%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 22%,#000 48%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+  mask-composite:intersect}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:72px;padding-bottom:80px}
+.hero-txt{max-width:540px}
+.tag{display:inline-flex;align-items:flex-start;line-height:1.5;gap:8px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tag::before{content:"";flex:none;margin-top:.5em;width:8px;height:8px;border-radius:50%;background:var(--acc);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.04;letter-spacing:-.03em;margin:16px 0 22px;font-weight:800}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:19px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16.5px;transition:.15s}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-d)}
+.btn.ghost{background:#fff;border:1.5px solid var(--g2);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--blue)}
+.facts{display:flex;gap:30px;margin-top:42px;flex-wrap:wrap}
+.facts div{border-left:2px solid var(--g2);padding-left:14px}
+.facts b{display:block;font-size:22px;letter-spacing:-.02em}
 .facts span{font-size:14px;color:var(--muted)}
 
-/* monitor art */
-.monitor{background:var(--dark);border-radius:22px;padding:14px;box-shadow:0 30px 60px -25px rgba(21,20,15,.55);transform:rotate(1.2deg)}
-.screens{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.scr{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#23221c}
-.scr svg{width:100%;height:100%;display:block}
-.scr .lbl{position:absolute;left:8px;top:6px;font-size:10px;color:#cfc8b4}
-.scr .rec{position:absolute;right:8px;top:6px;font-size:10px;color:#fff;display:flex;align-items:center;gap:4px}
-.scr .rec::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rec);animation:blink 1.4s infinite}
-.scan{position:absolute;inset:0;background:linear-gradient(transparent 0,rgba(245,165,36,.18) 50%,transparent 100%);height:30%;animation:scan 4s linear infinite}
-@keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(340%)}}
-.mbar{display:flex;justify-content:space-between;color:#9d9682;font-size:11px;padding:10px 4px 2px}
-.mbar b{color:var(--acc)}
-
 /* sections */
-section{padding:88px 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
-.num{font-size:13px;color:var(--acc2);font-weight:700}
-h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.03em;line-height:1.08;margin-top:6px}
-.head p{color:var(--muted);max-width:420px}
-.dark{background:var(--dark);color:#f4f1ea}
-.dark .head p,.dark .muted{color:#a8a18e}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.num{font-size:13px;color:var(--blue);font-weight:700}
+h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.025em;line-height:1.1;margin-top:6px}
+.head p{color:var(--muted);max-width:440px}
+.grey{background:var(--g1)}
 
 /* services */
 .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;grid-template-columns:64px 1fr;gap:20px;transition:.2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(21,20,15,.35)}
-.ico{width:64px;height:64px;border-radius:16px;background:var(--dark);display:grid;place-items:center}
-.ico svg{width:34px;height:34px}
-.card h3{font-size:21px;letter-spacing:-.01em;margin-bottom:6px}
+.card{background:#fff;border:1px solid var(--g2);border-radius:var(--r);padding:30px;display:grid;grid-template-columns:60px 1fr;gap:20px;transition:.2s}
+.card:hover{border-color:var(--blue);box-shadow:0 18px 40px -26px rgba(28,30,36,.35)}
+.ico{width:60px;height:60px;border-radius:14px;background:var(--g1);display:grid;place-items:center}
+.ico svg{width:30px;height:30px}
+.card h3{font-size:20px;letter-spacing:-.01em;margin-bottom:6px}
 .card p{color:var(--muted);font-size:16px}
 .card ul{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
-.card li{font-size:13px;font-weight:600;background:var(--bg);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.card li{font-size:13px;font-weight:600;background:var(--g1);padding:4px 10px;border-radius:6px}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #34322a}
-.step{padding:28px 24px 8px 0;position:relative}
-.step+.step{padding-left:24px;border-left:1px solid #34322a}
-.step b{display:block;font-size:54px;line-height:1;color:var(--acc);letter-spacing:-.04em;margin-bottom:14px}
+/* process */
+.how{display:grid;grid-template-columns:270px 1fr;gap:64px;align-items:center}
+.ph{position:relative;margin:18px 18px 18px 0}
+.ph img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:58% 45%}
+.ph::before{content:"";position:absolute;z-index:2;top:-16px;left:-16px;width:62%;height:48%;border-top:2px solid var(--blue);border-left:2px solid var(--blue);pointer-events:none}
+.ph::after{content:"";position:absolute;z-index:0;right:-18px;bottom:-18px;width:58%;height:66%;background:var(--g2)}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
+.step b{display:block;font-size:15px;color:var(--blue);margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--g2)}
 .step h3{font-size:20px;margin-bottom:6px}
-.step p{color:#a8a18e;font-size:15.5px}
+.step p{color:var(--muted);font-size:16px}
 
-/* faq */
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 22px}
-summary{list-style:none;cursor:pointer;font-weight:700;padding:20px 30px 20px 0;position:relative}
+/* faq: две независимые колонки, раскрытие не трогает соседей */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.faq-col{display:grid;gap:14px;align-content:start}
+details{background:#fff;border:1px solid var(--g2);border-radius:12px;padding:0 22px;transition:border-color .2s}
+details[open]{border-color:var(--blue)}
+summary{list-style:none;cursor:pointer;font-weight:700;padding:19px 34px 19px 0;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:0;top:15px;font-size:26px;font-weight:400;color:var(--acc2);transition:.2s}
-details[open] summary::after{transform:rotate(45deg)}
+summary::after{content:"+";position:absolute;right:0;top:13px;font-size:26px;font-weight:400;color:var(--blue);transition:.2s}
+details[open] summary::after{transform:rotate(45deg);color:var(--acc)}
 details p{color:var(--muted);padding-bottom:20px;font-size:16px}
 
 /* contact */
-.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
-.side p{margin:14px 0 24px}
-.side a.big{display:block;font-size:30px;font-weight:850;letter-spacing:-.02em;text-decoration:none;color:var(--acc)}
-.side .mail{display:inline-block;margin-top:8px;color:#f4f1ea}
-form{background:var(--paper);color:var(--ink);border-radius:22px;padding:30px;display:grid;gap:14px}
+.contact-sec{position:relative;color:#fff;background:#1c1e24 url(installer.webp) 35% center/cover no-repeat}
+.contact-sec::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,20,27,.86) 0%,rgba(18,20,27,.68) 50%,rgba(18,20,27,.5) 100%)}
+.contact{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.contact-sec .num{color:#c3cbe0}
+.side p{margin:14px 0 26px;color:#dfe2ea;max-width:420px}
+.side a.big{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff}
+.side .mail{display:inline-block;margin-top:8px;color:#dfe2ea}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:30px;display:grid;gap:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
 label{font-size:14px;font-weight:700;display:grid;gap:6px}
-input,select,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--acc)}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--g2);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .hp{position:absolute;left:-9999px}
 #status{font-size:15px;font-weight:600;min-height:22px}
 .small{font-size:13px;color:var(--muted)}
 
 /* requisites */
-.req{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.req{border:1px solid var(--g2);border-radius:var(--r);overflow:hidden}
 .req dl{display:grid;grid-template-columns:260px 1fr}
-.req dt,.req dd{padding:14px 24px;border-bottom:1px solid var(--line)}
-.req dt{color:var(--muted);font-size:15px;background:#faf7ef}
+.req dt,.req dd{padding:14px 24px;border-bottom:1px solid var(--g2)}
+.req dt{color:var(--muted);font-size:15px;background:var(--g1)}
 .req dd{font-weight:600;word-break:break-word}
 .req dl>*:nth-last-child(-n+2){border-bottom:0}
 
-footer{padding:30px 0 40px;color:var(--muted);font-size:14px}
+footer{padding:28px 0 36px;color:var(--muted);font-size:14px;background:var(--g1)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 @media (max-width:900px){
   nav{display:none}
-  .hero .wrap,.contact{grid-template-columns:1fr}
-  .hero{padding:36px 0 56px}
-  .monitor{transform:none}
+  .hero{display:block;min-height:0}
+  .hero-img{position:relative;width:100%;height:320px;background-position:60% center;
+    -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(180deg,#000 50%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+  .hero .wrap{padding-top:0;padding-bottom:60px;margin-top:-40px}
+  .contact,.how{grid-template-columns:1fr}
+  .how{gap:44px}
+  .ph{max-width:190px}
   .svc,.faq{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .step:nth-child(3){padding-left:0;border-left:0}
-  .step:nth-child(n+3){border-top:1px solid #34322a}
-  section{padding:64px 0}
+  section{padding:68px 0}
+  .contact-sec::before{background:rgba(18,20,27,.74)}
 }
 @media (max-width:560px){
   .call span{display:none}
   .logo small{display:none}
   .card{grid-template-columns:1fr;padding:24px}
-  .steps{grid-template-columns:1fr}
-  .step,.step+.step{padding-left:0;border-left:0}
-  .step+.step{border-top:1px solid #34322a}
+  .steps{grid-template-columns:1fr;gap:26px}
   .two{grid-template-columns:1fr}
   .req dl{grid-template-columns:1fr}
   .req dt{border-bottom:0;padding-bottom:2px}
   .req dd{padding-top:2px}
   .side a.big{font-size:26px}
+  form{padding:22px}
 }
 </style>
 </head>
@@ -159,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a class="logo" href="#top"><i><b></b></i><span>ВидеоМонтаж<small>ИП Такшаитов И. К.</small></span></a>
     <nav>
       <a href="#services">Услуги</a>
-      <a href="#how">Как работаю</a>
+      <a href="#how">Порядок работ</a>
       <a href="#faq">Вопросы</a>
       <a href="#contact">Контакты</a>
     </nav>
@@ -169,42 +175,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <main id="top">
 <div class="hero">
+  <div class="hero-img" role="img" aria-label="Монитор с изображением с четырёх камер видеонаблюдения"></div>
   <div class="wrap">
-    <div>
-      <span class="tag">Зеленоград · Москва · область</span>
+    <div class="hero-txt">
+      <span class="tag">Зеленоград · Москва · Московская область</span>
       <h1>Монтаж <em>видеонаблюдения</em> под ключ</h1>
-      <p class="lead">Подберу камеры под задачу, аккуратно проложу кабель, установлю и настрою регистратор. Картинка с камер — у вас в телефоне, где бы вы ни были.</p>
+      <p class="lead">Подбор камеры под задачу, прокладка кабеля, установка и настройка регистратора. Картинка с камер — у вас в телефоне, где бы вы ни были.</p>
       <div class="cta">
         <a class="btn primary" href="#contact">Рассчитать стоимость</a>
         <a class="btn ghost" href="tel:+79262764656">Позвонить</a>
       </div>
       <div class="facts">
-        <div><b>Бесплатно</b><span>выезд и смета</span></div>
+        <div><b>Бесплатно</b><span>выезд и составление сметы</span></div>
         <div><b>1 день</b><span>типовой монтаж</span></div>
-        <div><b>Гарантия</b><span>на работы</span></div>
+        <div><b>Гарантия</b><span>на выполненные работы</span></div>
       </div>
-    </div>
-
-    <div class="monitor" aria-hidden="true">
-      <div class="screens">
-        <div class="scr">
-          <svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#2b2a23"/><path d="M0 100 L60 55 L100 55 L160 100Z" fill="#35342b"/><rect x="62" y="22" width="36" height="34" fill="#3d3b31"/><rect x="74" y="36" width="12" height="20" fill="#2b2a23"/><path d="M62 22 L80 10 L98 22Z" fill="#4a473b"/><rect x="18" y="58" width="22" height="12" rx="2" fill="#4a473b"/><circle cx="23" cy="71" r="3" fill="#2b2a23"/><circle cx="35" cy="71" r="3" fill="#2b2a23"/></svg>
-          <span class="lbl mono">CAM 01 · ДВОР</span><span class="rec mono">REC</span><div class="scan"></div>
-        </div>
-        <div class="scr">
-          <svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#26251f"/><rect x="20" y="20" width="40" height="80" fill="#302f27"/><rect x="26" y="30" width="28" height="70" fill="#3a382f"/><circle cx="48" cy="66" r="2" fill="#f5a524"/><rect x="80" y="30" width="60" height="40" fill="#302f27"/><path d="M0 100 L160 100 L160 92 L0 92Z" fill="#34322a"/></svg>
-          <span class="lbl mono">CAM 02 · ВХОД</span><span class="rec mono">REC</span>
-        </div>
-        <div class="scr">
-          <svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#28271f"/><path d="M0 100 L50 40 L110 40 L160 100Z" fill="#33322a"/><g fill="#4a473b"><rect x="54" y="48" width="18" height="10" rx="2"/><rect x="88" y="48" width="18" height="10" rx="2"/><rect x="40" y="66" width="22" height="13" rx="2"/><rect x="98" y="66" width="22" height="13" rx="2"/></g><path d="M80 40 V100" stroke="#5a5646" stroke-dasharray="4 4"/></svg>
-          <span class="lbl mono">CAM 03 · ПАРКОВКА</span><span class="rec mono">REC</span>
-        </div>
-        <div class="scr">
-          <svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#25241e"/><rect x="0" y="62" width="160" height="38" fill="#2f2e26"/><rect x="24" y="40" width="70" height="24" fill="#3a382f"/><rect x="104" y="18" width="36" height="46" fill="#302f27"/><g fill="#4a473b"><rect x="108" y="22" width="28" height="6"/><rect x="108" y="32" width="28" height="6"/><rect x="108" y="42" width="28" height="6"/></g></svg>
-          <span class="lbl mono">CAM 04 · СКЛАД</span><span class="rec mono">REC</span><div class="scan" style="animation-delay:-2s"></div>
-        </div>
-      </div>
-      <div class="mbar mono"><span>NVR · 4/8 CH</span><span id="clock">00:00:00</span><span><b>●</b> ONLINE</span></div>
     </div>
   </div>
 </div>
@@ -212,41 +197,44 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="services">
   <div class="wrap">
     <div class="head">
-      <div><span class="num mono">01 / УСЛУГИ</span><h2>Что делаю</h2></div>
-      <p>От одной камеры на калитку до системы на склад или офис. Работаю с любым оборудованием — своим или вашим.</p>
+      <div><span class="num mono">01 / УСЛУГИ</span><h2>Услуги</h2></div>
+      <p>Монтаж систем видеонаблюдения для частных домов, офисов, торговых и складских помещений. Возможна установка оборудования заказчика.</p>
     </div>
     <div class="svc">
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l12-3 2 6-12 3z"/><path d="M17 8l4 1v4l-4-1"/><path d="M7 13v4H4"/><path d="M4 15v6"/></svg></div>
-        <div><h3>Установка камер</h3><p>Уличные и внутренние камеры для дома, дачи, офиса, магазина, склада, подъезда.</p><ul><li>IP</li><li>AHD / аналог</li><li>Wi-Fi камеры</li><li>PoE</li></ul></div>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6C7CA2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l12-3 2 6-12 3z"/><path d="M17 8l4 1v4l-4-1"/><path d="M7 13v4H4"/><path d="M4 15v6"/></svg></div>
+        <div><h3>Установка камер</h3><p>Монтаж уличных и внутренних камер: частные дома, дачи, офисы, магазины, склады, подъезды.</p><ul><li>IP</li><li>AHD / аналог</li><li>Wi-Fi камеры</li><li>PoE</li></ul></div>
       </div>
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="10" rx="2"/><path d="M7 11h.01M11 11h6"/><path d="M8 20h8M12 16v4"/></svg></div>
-        <div><h3>Регистраторы и архив</h3><p>Установка и настройка видеорегистратора, подбор дисков под нужную глубину архива.</p><ul><li>NVR / DVR</li><li>Запись по движению</li><li>Архив 7–60 дней</li></ul></div>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6C7CA2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="10" rx="2"/><path d="M7 11h.01M11 11h6"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <div><h3>Регистраторы и архив</h3><p>Установка и настройка видеорегистраторов, подбор накопителей под требуемую глубину архива.</p><ul><li>NVR / DVR</li><li>Запись по движению</li><li>Архив 7–60 дней</li></ul></div>
       </div>
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><h3>Просмотр с телефона</h3><p>Настрою удалённый доступ: смотрите камеры онлайн и архив из любой точки, получайте уведомления о движении.</p><ul><li>iOS / Android</li><li>Компьютер</li><li>Уведомления</li></ul></div>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6C7CA2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h3>Удалённый просмотр</h3><p>Настройка удалённого доступа: просмотр камер в реальном времени и архива с телефона или компьютера, уведомления о движении.</p><ul><li>iOS / Android</li><li>Компьютер</li><li>Уведомления</li></ul></div>
       </div>
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
-        <div><h3>Ремонт и обслуживание</h3><p>Диагностика и восстановление старых систем, замена камер, перенастройка, расширение и плановое обслуживание.</p><ul><li>Диагностика</li><li>Модернизация</li><li>Обслуживание</li></ul></div>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#6C7CA2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+        <div><h3>Ремонт и обслуживание</h3><p>Диагностика и восстановление действующих систем, замена камер, перенастройка, расширение и плановое обслуживание.</p><ul><li>Диагностика</li><li>Модернизация</li><li>Обслуживание</li></ul></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="how" class="dark">
+<section id="how" class="grey">
   <div class="wrap">
     <div class="head">
-      <div><span class="num mono">02 / ПРОЦЕСС</span><h2>Как работаю</h2></div>
-      <p>Без сюрпризов в смете: цена согласуется до начала работ и не меняется.</p>
+      <div><span class="num mono">02 / ПРОЦЕСС</span><h2>Порядок работ</h2></div>
+      <p>Стоимость согласовывается до начала монтажа и фиксируется в смете.</p>
     </div>
-    <div class="steps">
-      <div class="step"><b class="mono">01</b><h3>Заявка</h3><p>Звоните или оставляете заявку — обсудим задачу и что нужно видеть.</p></div>
-      <div class="step"><b class="mono">02</b><h3>Выезд и смета</h3><p>Бесплатно осматриваю объект, подбираю точки установки и оборудование.</p></div>
-      <div class="step"><b class="mono">03</b><h3>Монтаж</h3><p>Прокладываю кабель аккуратно — в гофре, кабель-канале или скрыто. Ставлю камеры и регистратор.</p></div>
-      <div class="step"><b class="mono">04</b><h3>Настройка и сдача</h3><p>Настраиваю запись и телефон, показываю как пользоваться. Даю гарантию.</p></div>
+    <div class="how">
+      <figure class="ph"><img src="dome.webp" alt="Купольная камера видеонаблюдения на потолке" loading="lazy" width="1448" height="1086"></figure>
+      <div class="steps">
+        <div class="step"><b class="mono">01</b><h3>Заявка</h3><p>Приём заявки по телефону или через форму на сайте, уточнение задачи и зон наблюдения.</p></div>
+        <div class="step"><b class="mono">02</b><h3>Выезд и смета</h3><p>Бесплатный осмотр объекта, определение точек установки и подбор оборудования.</p></div>
+        <div class="step"><b class="mono">03</b><h3>Монтаж</h3><p>Прокладка кабеля в гофре, кабель-канале или скрытым способом, установка камер и регистратора.</p></div>
+        <div class="step"><b class="mono">04</b><h3>Настройка и сдача</h3><p>Настройка записи и удалённого доступа, инструктаж по работе с системой, гарантия на работы.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -254,28 +242,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="faq">
   <div class="wrap">
     <div class="head">
-      <div><span class="num mono">03 / FAQ</span><h2>Частые вопросы</h2></div>
-      <p>Не нашли ответ? Позвоните — проконсультирую бесплатно.</p>
+      <div><span class="num mono">03 / ВОПРОСЫ</span><h2>Вопросы и ответы</h2></div>
+      <p>Консультация по телефону — бесплатно.</p>
     </div>
     <div class="faq">
-      <details><summary>Сколько стоит установить видеонаблюдение?</summary><p>Зависит от количества камер, длины кабельных трасс и выбранного оборудования. Точную смету делаю после бесплатного выезда — цена фиксируется до начала работ.</p></details>
-      <details><summary>Какие камеры лучше: IP или аналоговые?</summary><p>Для новых систем обычно советую IP: лучше картинка, питание по одному кабелю (PoE), проще расширять. Аналоговые (AHD) выгодны, когда уже проложен коаксиальный кабель.</p></details>
-      <details><summary>Можно смотреть камеры с телефона?</summary><p>Да. Настраиваю приложение на ваш телефон и компьютер: онлайн-просмотр, архив и уведомления о движении из любой точки, где есть интернет.</p></details>
-      <details><summary>Сколько дней хранится запись?</summary><p>Сколько нужно — от недели до двух месяцев. Зависит от числа камер, качества записи и объёма диска. Подберу диск под нужную глубину архива.</p></details>
-      <details><summary>Можно установить оборудование, которое я купил сам?</summary><p>Да, установлю и настрою ваше оборудование. Если нужно — помогу подобрать и закупить подходящие камеры и регистратор.</p></details>
-      <details><summary>Работаете на улице зимой?</summary><p>Да, монтаж уличных камер выполняю круглый год. Ставлю камеры с подходящим температурным режимом и защитой от влаги.</p></details>
-      <details><summary>Работаете с организациями?</summary><p>Да, работаю с юрлицами и ИП по договору, с безналичной оплатой и закрывающими документами.</p></details>
-      <details><summary>Как быстро сможете приехать?</summary><p>По Зеленограду — обычно в день обращения или на следующий день. По Москве и области — по договорённости.</p></details>
+      <div class="faq-col">
+        <details><summary>Сколько стоит установка видеонаблюдения?</summary><p>Стоимость зависит от количества камер, протяжённости кабельных трасс и выбранного оборудования. Точная смета составляется после бесплатного выезда на объект, цена фиксируется до начала работ.</p></details>
+        <details><summary>Какие камеры выбрать: IP или аналоговые?</summary><p>Для новых систем рекомендуются IP-камеры: более высокое качество изображения, питание по одному кабелю (PoE), простое расширение системы. Аналоговые камеры (AHD) целесообразны при наличии проложенного коаксиального кабеля.</p></details>
+        <details><summary>Можно ли смотреть камеры с телефона?</summary><p>Да. Приложение настраивается на телефон и компьютер заказчика: просмотр в реальном времени, доступ к архиву и уведомления о движении из любой точки с доступом в интернет.</p></details>
+        <details><summary>Сколько дней хранится запись?</summary><p>От одной недели до двух месяцев — в зависимости от количества камер, качества записи и объёма накопителя. Накопитель подбирается под требуемую глубину архива.</p></details>
+      </div>
+      <div class="faq-col">
+        <details><summary>Возможна ли установка оборудования заказчика?</summary><p>Да, выполняется монтаж и настройка оборудования заказчика. По запросу оказывается помощь в подборе и закупке камер и регистратора.</p></details>
+        <details><summary>Выполняется ли монтаж зимой?</summary><p>Да, монтаж уличных камер выполняется круглый год. Устанавливаются камеры с соответствующим температурным диапазоном и защитой от влаги.</p></details>
+        <details><summary>Возможна ли работа с организациями?</summary><p>Да, работа с юридическими лицами и ИП ведётся по договору, с безналичной оплатой и полным пакетом закрывающих документов.</p></details>
+        <details><summary>Каковы сроки выезда на объект?</summary><p>По Зеленограду — как правило, в день обращения или на следующий день. По Москве и Московской области — по согласованию.</p></details>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="dark">
+<section id="contact" class="contact-sec">
   <div class="wrap contact">
     <div class="side">
       <span class="num mono">04 / КОНТАКТЫ</span>
       <h2>Оставьте заявку</h2>
-      <p class="muted">Перезвоню, отвечу на вопросы и договоримся о бесплатном выезде.</p>
+      <p>Специалист свяжется с вами, ответит на вопросы и согласует время бесплатного выезда.</p>
       <a class="big" href="tel:+79262764656">+7 (926) 276-46-56</a>
       <a class="mail" href="mailto:info@zelcam.ru">info@zelcam.ru</a>
     </div>
@@ -287,11 +279,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <label>Имя<input name="Имя" autocomplete="name" required></label>
         <label>Телефон<input name="Телефон" type="tel" autocomplete="tel" required></label>
       </div>
-      <label>Что нужно
+      <label>Услуга
         <select name="Услуга">
           <option>Установка камер</option>
           <option>Видеорегистратор и архив</option>
-          <option>Просмотр с телефона</option>
+          <option>Удалённый просмотр</option>
           <option>Ремонт и обслуживание</option>
           <option>Другое</option>
         </select>
@@ -329,24 +321,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="y">2026</span> ИП Такшаитов И. К. · Монтаж видеонаблюдения</span>
+    <span>© <span id="y">2026</span> ИП Такшаитов И. К. · Монтаж систем видеонаблюдения</span>
     <span>Зеленоград · Москва · Московская область</span>
   </div>
 </footer>
 
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
-const c=document.getElementById('clock');
-const tick=()=>{c.textContent=new Date().toLocaleTimeString('ru-RU')};tick();setInterval(tick,1000);
 const f=document.getElementById('lead'),s=document.getElementById('status');
 f.addEventListener('submit',async e=>{
-  e.preventDefault();s.textContent='Отправляю…';
+  e.preventDefault();s.textContent='Отправка…';
   try{
     const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
     const j=await r.json().catch(()=>({}));
     if(!r.ok||String(j.success)!=='true')throw 0;
-    f.reset();s.textContent='Спасибо! Заявка отправлена, скоро перезвоню.';
-  }catch(_){s.textContent='Не удалось отправить. Позвоните или напишите на info@zelcam.ru';}
+    f.reset();s.textContent='Спасибо! Заявка принята, специалист свяжется с вами в ближайшее время.';
+  }catch(_){s.textContent='Не удалось отправить заявку. Позвоните по телефону или напишите на info@zelcam.ru';}
 });
 </script>
 </body>
