@@ -37,10 +37,10 @@ nav a:hover{color:var(--blue)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;min-height:640px;display:flex;align-items:center}
-.hero-img{position:absolute;top:0;right:0;bottom:0;width:58%;background:url(screens.webp) 62% center/cover no-repeat;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 22%,#000 48%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+.hero-img{position:absolute;top:36px;right:0;bottom:36px;width:46%;max-width:760px;background:url(screens.webp) 60% center/cover no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.4) 18%,#000 40%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
   -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 22%,#000 48%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.4) 18%,#000 40%),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);
   mask-composite:intersect}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-top:72px;padding-bottom:80px}
 .hero-txt{max-width:540px}
@@ -56,10 +56,10 @@ h1 em{font-style:normal;color:var(--blue)}
 .btn.primary:hover{background:var(--blue-d)}
 .btn.ghost{background:#fff;border:1.5px solid var(--g2);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--blue)}
-.facts{display:flex;gap:30px;margin-top:42px;flex-wrap:wrap}
-.facts div{border-left:2px solid var(--g2);padding-left:14px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:26px;margin-top:42px}
+.facts div{border-left:2px solid var(--g2);padding-left:12px;min-width:0}
 .facts b{display:block;font-size:22px;letter-spacing:-.02em}
-.facts span{font-size:14px;color:var(--muted)}
+.facts span{display:block;font-size:14px;line-height:1.35;color:var(--muted)}
 
 /* sections */
 section{padding:96px 0}
@@ -83,7 +83,7 @@ h2{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.025em;line-height:1.1;margi
 /* process */
 .how{display:grid;grid-template-columns:270px 1fr;gap:64px;align-items:center}
 .ph{position:relative;margin:18px 18px 18px 0}
-.ph img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:58% 45%}
+.ph img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:86% 50%}
 .ph::before{content:"";position:absolute;z-index:2;top:-16px;left:-16px;width:62%;height:48%;border-top:2px solid var(--blue);border-left:2px solid var(--blue);pointer-events:none}
 .ph::after{content:"";position:absolute;z-index:0;right:-18px;bottom:-18px;width:58%;height:66%;background:var(--g2)}
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
@@ -103,14 +103,16 @@ details[open] summary::after{transform:rotate(45deg);color:var(--acc)}
 details p{color:var(--muted);padding-bottom:20px;font-size:16px}
 
 /* contact */
-.contact-sec{position:relative;color:#fff;background:#1c1e24 url(installer.webp) 35% center/cover no-repeat}
-.contact-sec::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,20,27,.86) 0%,rgba(18,20,27,.68) 50%,rgba(18,20,27,.5) 100%)}
-.contact{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.contact-sec{position:relative;overflow:hidden;background:var(--g1)}
+.contact-bg{position:absolute;top:0;bottom:0;left:0;width:56%;background:linear-gradient(90deg,rgba(18,20,27,.72),rgba(18,20,27,.5)),url(installer.webp) 100% 30%/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 100%);mask-image:linear-gradient(90deg,#000 78%,transparent 100%)}
+.side{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.contact{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.contact .side{padding-top:40px}
 .contact-sec .num{color:#c3cbe0}
 .side p{margin:14px 0 26px;color:#dfe2ea;max-width:420px}
 .side a.big{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff}
 .side .mail{display:inline-block;margin-top:8px;color:#dfe2ea}
-form{background:#fff;color:var(--ink);border-radius:16px;padding:30px;display:grid;gap:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:30px;display:grid;gap:14px;box-shadow:0 24px 50px -30px rgba(28,30,36,.45)}
 label{font-size:14px;font-weight:700;display:grid;gap:6px}
 input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--g2);border-radius:10px;background:#fff;color:var(--ink);width:100%}
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue)}
@@ -120,12 +122,12 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue)}
 .small{font-size:13px;color:var(--muted)}
 
 /* requisites */
-.req{border:1px solid var(--g2);border-radius:var(--r);overflow:hidden}
-.req dl{display:grid;grid-template-columns:260px 1fr}
-.req dt,.req dd{padding:14px 24px;border-bottom:1px solid var(--g2)}
-.req dt{color:var(--muted);font-size:15px;background:var(--g1)}
+#requisites{padding:44px 0}
+#requisites h2{font-size:22px;margin:0 0 14px}
+.req{display:grid;grid-template-columns:repeat(4,auto);gap:10px 34px;justify-content:start;font-size:14px;line-height:1.35}
+.req div{min-width:0}.req .w{grid-column:span 2}
+.req dt{color:var(--muted);font-size:12px}
 .req dd{font-weight:600;word-break:break-word}
-.req dl>*:nth-last-child(-n+2){border-bottom:0}
 
 footer{padding:28px 0 36px;color:var(--muted);font-size:14px;background:var(--g1)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -133,16 +135,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:900px){
   nav{display:none}
   .hero{display:block;min-height:0}
-  .hero-img{position:relative;width:100%;height:320px;background-position:60% center;
+  .hero-img{position:relative;top:auto;bottom:auto;max-width:none;width:100%;height:300px;background-position:60% center;
     -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);
     mask-image:linear-gradient(180deg,#000 50%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
-  .hero .wrap{padding-top:0;padding-bottom:60px;margin-top:-40px}
+  .hero .wrap{padding-top:0;padding-bottom:60px;margin-top:-6px}
   .contact,.how{grid-template-columns:1fr}
   .how{gap:44px}
   .ph{max-width:190px}
   .svc,.faq{grid-template-columns:1fr}
   section{padding:68px 0}
-  .contact-sec::before{background:rgba(18,20,27,.74)}
+  .contact-bg{width:100%;bottom:auto;height:440px;background-position:78% 30%,78% 30%;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+  .side{min-height:360px;padding-top:10px}
 }
 @media (max-width:560px){
   .call span{display:none}
@@ -150,9 +153,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .card{grid-template-columns:1fr;padding:24px}
   .steps{grid-template-columns:1fr;gap:26px}
   .two{grid-template-columns:1fr}
-  .req dl{grid-template-columns:1fr}
-  .req dt{border-bottom:0;padding-bottom:2px}
-  .req dd{padding-top:2px}
+  .req{grid-template-columns:1fr 1fr;gap:10px 14px}
+  .req dd.mono{font-size:12.5px;letter-spacing:0}
+  .facts{gap:12px}
+  .facts b{font-size:17px}
+  .facts span{font-size:12.5px}
   .side a.big{font-size:26px}
   form{padding:22px}
 }
@@ -263,6 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </section>
 
 <section id="contact" class="contact-sec">
+  <div class="contact-bg" role="img" aria-label="Монтаж камеры видеонаблюдения"></div>
   <div class="wrap contact">
     <div class="side">
       <span class="num mono">04 / КОНТАКТЫ</span>
@@ -299,22 +305,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="requisites">
   <div class="wrap">
-    <div class="head">
-      <div><span class="num mono">05 / РЕКВИЗИТЫ</span><h2>Реквизиты</h2></div>
-    </div>
-    <div class="req">
-      <dl>
-        <dt>Наименование</dt><dd>Индивидуальный предприниматель Такшаитов Илдар Кямилевич</dd>
-        <dt>ИНН</dt><dd class="mono">773513228151</dd>
-        <dt>Адрес регистрации</dt><dd>г. Москва, г. Зеленоград, корп. 1441</dd>
-        <dt>Расчётный счёт</dt><dd class="mono">40802810990810149277</dd>
-        <dt>Банк</dt><dd>Филиал «Центральный» Банка ВТБ (ПАО)</dd>
-        <dt>БИК</dt><dd class="mono">044525411</dd>
-        <dt>Корр. счёт</dt><dd class="mono">30101810145250000411</dd>
-        <dt>Телефон</dt><dd>+7 (926) 276-46-56</dd>
-        <dt>E-mail</dt><dd>info@zelcam.ru</dd>
-      </dl>
-    </div>
+    <h2>Реквизиты</h2>
+    <dl class="req">
+      <div class="w"><dt>Наименование</dt><dd>ИП Такшаитов Илдар Кямилевич</dd></div>
+      <div><dt>ИНН</dt><dd class="mono">773513228151</dd></div>
+      <div><dt>Адрес регистрации</dt><dd>г. Москва, г. Зеленоград, корп. 1441</dd></div>
+      <div class="w"><dt>Банк</dt><dd>Филиал «Центральный» Банка ВТБ (ПАО)</dd></div>
+      <div><dt>БИК</dt><dd class="mono">044525411</dd></div>
+      <div><dt>Расчётный счёт</dt><dd class="mono">40802810990810149277</dd></div>
+      <div><dt>Корр. счёт</dt><dd class="mono">30101810145250000411</dd></div>
+      <div><dt>Телефон / e-mail</dt><dd>+7 (926) 276-46-56 · info@zelcam.ru</dd></div>
+    </dl>
   </div>
 </section>
 </main>
