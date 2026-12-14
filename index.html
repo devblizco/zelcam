@@ -54,6 +54,7 @@ h1 em{font-style:normal;color:var(--blue)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16.5px;transition:.15s}
 .btn.primary{background:var(--blue);color:#fff}
 .btn.primary:hover{background:var(--blue-d)}
+.btn:disabled{opacity:.65;cursor:wait}
 .btn.ghost{background:#fff;border:1.5px solid var(--g2);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--blue)}
 .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:26px;margin-top:42px}
@@ -297,7 +298,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <label>Объект и пожелания<textarea name="Сообщение" rows="4" placeholder="Например: частный дом, 4 камеры по периметру"></textarea></label>
       <input class="hp" name="_honey" tabindex="-1" autocomplete="off">
       <button class="btn primary" type="submit">Отправить заявку</button>
-      <div id="status"></div>
+      <div id="status" role="status"></div>
       <p class="small">Нажимая кнопку, вы соглашаетесь на обработку указанных данных для связи с вами.</p>
     </form>
   </div>
@@ -331,13 +332,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 document.getElementById('y').textContent=new Date().getFullYear();
 const f=document.getElementById('lead'),s=document.getElementById('status');
 f.addEventListener('submit',async e=>{
-  e.preventDefault();s.textContent='Отправка…';
+  e.preventDefault();
+  const b=f.querySelector('button[type=submit]');
+  if(b.disabled)return;
+  b.disabled=true;b.textContent='Отправка…';s.textContent='';
+  const t=setTimeout(()=>{s.textContent='Заявка отправляется, это может занять до двух минут. Пожалуйста, не закрывайте страницу. Если вопрос срочный, позвоните: +7 (926) 276-46-56';},5000);
   try{
-    const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+    const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f),keepalive:true});
     const j=await r.json().catch(()=>({}));
     if(!r.ok||String(j.success)!=='true')throw 0;
     f.reset();s.textContent='Спасибо! Заявка принята, специалист свяжется с вами в ближайшее время.';
   }catch(_){s.textContent='Не удалось отправить заявку. Позвоните по телефону или напишите на info@zelcam.ru';}
+  finally{clearTimeout(t);b.disabled=false;b.textContent='Отправить заявку';}
 });
 </script>
 </body>
